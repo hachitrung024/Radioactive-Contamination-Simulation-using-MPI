@@ -1,0 +1,1 @@
+mpirun -np 5 ./main.exe 1
